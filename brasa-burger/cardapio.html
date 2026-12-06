@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vitrine demonstrativa da Brasa Burger. Lanches, porções, adicionais e bebidas.">
+  <meta name="robots" content="noindex">
+  <title>Cardápio • Brasa Burger</title>
+  <link rel="stylesheet" href="style.css?v=icones-sociais">
+  <script type="module" src="cardapio.js?v=demo"></script>
+  <script type="module" src="redes-demo.js?v=icones-sociais"></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="index.html" aria-label="Brasa Burger, início">BRASA<span>BURGER</span></a>
+    <a class="button small ghost" href="index.html">Início</a>
+  </header>
+  <main class="shell menu-page">
+    <section class="menu-intro" aria-labelledby="menu-title">
+      <p class="eyebrow"><span></span> VITRINE DEMONSTRATIVA</p>
+      <h1 id="menu-title">Cardápio</h1>
+    </section>
+    <section id="catalogo" aria-label="Itens do cardápio">
+      <div class="menu-tools">
+        <div class="filters" role="group" aria-label="Filtrar por categoria">
+          <button type="button" data-category="todos" aria-pressed="true">Todos</button>
+          <button type="button" data-category="combos" aria-pressed="false">Combos</button>
+          <button type="button" data-category="burgers" aria-pressed="false">Lanches</button>
+          <button type="button" data-category="porcoes" aria-pressed="false">Porções</button>
+          <button type="button" data-category="adicionais" aria-pressed="false">Adicionais</button>
+          <button type="button" data-category="bebidas" aria-pressed="false">Bebidas</button>
+          <button type="button" data-category="sobremesas" aria-pressed="false">Sobremesas</button>
+        </div>
+        <label class="search">Buscar no cardápio<input type="search" id="menu-search" placeholder="Nome do produto"></label>
+      </div>
+      <p id="menu-results" class="muted results" role="status"></p>
+      <div id="menu-items"></div>
+      <noscript><p>Ative o JavaScript para consultar os produtos.</p></noscript>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Brasa Burger</span><span>Demonstração</span></footer>
+</body>
+</html>
