@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Brasa Burger. Vitrine demonstrativa de lanches, porções e bebidas.">
+  <meta name="robots" content="noindex">
+  <title>Brasa Burger • Demonstração</title>
+  <link rel="stylesheet" href="style.css?v=icones-sociais">
+  <script type="module" src="burger.js?v=queda-1700ms"></script>
+  <script type="module" src="brasa.js?v=montagem"></script>
+  <script type="module" src="redes-demo.js?v=icones-sociais"></script>
+</head>
+<body>
+  <header class="shell top">
+    <a class="brand" href="index.html" aria-label="Brasa Burger, início">BRASA<span>BURGER</span></a>
+    <a class="button small" href="cardapio.html">Cardápio</a>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <canvas class="grill-fire" aria-hidden="true"></canvas>
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> VITRINE DEMONSTRATIVA</p>
+          <h1 id="hero-title" class="hero-name">Brasa <span>Burger</span></h1>
+          <a class="button hero-menu-link" href="cardapio.html">Explorar cardápio <span aria-hidden="true">+</span></a>
+        </div>
+        <figure class="hero-scene">
+          <div class="viewer-frame">
+            <canvas id="burger" role="img" aria-label="Hambúrguer com pão de gergelim, alface, cebola, tomate, carne e cheddar"></canvas>
+            <noscript><img class="burger-photo-fallback" src="ingredientes-foto.jpg" alt="Ingredientes do hambúrguer separados em camadas"></noscript>
+          </div>
+          <figcaption class="burger-sign">
+            <span>Brasa Burger</span>
+            <span class="burger-reflection" aria-hidden="true">Brasa Burger</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="shell featured" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div><p class="eyebrow">DO CARDÁPIO</p><h2 id="featured-title">Vai um burger?</h2></div>
+        <a class="button ghost" href="cardapio.html">Ver cardápio completo</a>
+      </div>
+      <a class="featured-item" href="cardapio.html?busca=Macanudo">
+        <div class="food-photo" role="img" aria-label="Imagem ilustrativa do Macanudo"></div>
+        <div class="featured-copy"><h3>Macanudo</h3><strong>R$ 39,00</strong></div>
+      </a>
+      <div class="category-links" aria-label="Categorias do cardápio">
+        <a href="cardapio.html?categoria=burgers">Burgers</a><a href="cardapio.html?categoria=porcoes">Porções</a><a href="cardapio.html?categoria=bebidas">Bebidas</a>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Brasa Burger</span><span>Demonstração</span></footer>
+</body>
+</html>
