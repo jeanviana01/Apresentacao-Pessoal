@@ -2,7 +2,7 @@
 (function () {
   "use strict";
 
-  var FOTOS = ["assets/img/foto-perfil-1.jpg", "assets/img/foto-perfil-2.jpg"];
+  var FOTOS = ["assets/img/foto-perfil-1.jpg?v=20261213", "assets/img/foto-perfil-2.jpg?v=20261213"];
   var POSICOES = ["50% 25%", "50% 12%"];
   var reduz = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var $ = function (id) { return document.getElementById(id); };
